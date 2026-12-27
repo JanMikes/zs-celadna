@@ -11,6 +11,7 @@ node_modules/
 /public/bundles/
 /var/
 /vendor/
+/config/reference.php
 ###< symfony/framework-bundle ###
 
 ###> phpunit/phpunit ###
